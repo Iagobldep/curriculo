@@ -1,0 +1,19 @@
+body {
+    font-family: 'Comic Sans MS', 'Comic Sans', cursive;
+}
+
+aside {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.minha_imagem {
+    width: 100px;
+    height: 100px;
+    transition: transform 0.5s ease;
+}
+
+.minha_imagem:hover {
+    transform: scale(1.1);
+}
